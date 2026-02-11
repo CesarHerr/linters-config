@@ -75,5 +75,6 @@ This is the **GitHub Actions configuration**. If you are looking for the **Stick
 ## Contributing
 
 Everybody is welcome to suggest changes in linters config files.
+hi_test
 
 In order to do it, fork this repository, create a new branch and open a Pull Request from your branch. A detailed description of this process: [A Step by Step Guide to Making Your First GitHub Contribution by Roshan Jossey](https://codeburst.io/a-step-by-step-guide-to-making-your-first-github-contribution-5302260a2940)
